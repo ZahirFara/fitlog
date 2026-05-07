@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #e5e5e5;
+    font-family: 'DM Mono', monospace;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #111111;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #3a3a3a;
+    border-radius: 2px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c8ff00;
+  }
+
+  ::selection {
+    background: #c8ff00;
+    color: #0a0a0a;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-acid text-iron-950 font-body font-medium text-sm px-5 py-2.5 
+           hover:bg-acid-dark transition-colors duration-150 
+           disabled:opacity-40 disabled:cursor-not-allowed
+           uppercase tracking-widest;
+  }
+
+  .btn-ghost {
+    @apply border border-iron-600 text-iron-200 font-body text-sm px-5 py-2.5
+           hover:border-iron-300 hover:text-white transition-colors duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed
+           uppercase tracking-widest;
+  }
+
+  .btn-danger {
+    @apply border border-danger text-danger font-body text-sm px-5 py-2.5
+           hover:bg-danger hover:text-white transition-colors duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed
+           uppercase tracking-widest;
+  }
+
+  .input-field {
+    @apply w-full bg-iron-800 border border-iron-600 text-iron-100 
+           font-body text-sm px-4 py-3
+           placeholder:text-iron-400
+           focus:outline-none focus:border-acid focus:ring-0
+           transition-colors duration-150;
+  }
+
+  .card {
+    @apply bg-iron-900 border border-iron-700;
+  }
+
+  .label {
+    @apply block text-xs text-iron-300 uppercase tracking-widest mb-2;
+  }
+
+  .page-title {
+    @apply font-display text-5xl text-white tracking-wide;
+  }
+
+  .section-divider {
+    @apply border-t border-iron-700 my-6;
+  }
+}
